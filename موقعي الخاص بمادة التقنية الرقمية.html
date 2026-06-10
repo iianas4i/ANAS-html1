@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<!-- saved from url=(0045)https://hilarious-begonia-904225.netlify.app/ -->
+<html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقعي الخاص بمادة التقنية الرقمية</title>
+
+  <!-- خط عربي احترافي -->
+  <link href="./موقعي الخاص بمادة التقنية الرقمية_files/css2" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Cairo', Arial, sans-serif;
+      font-size: 18px;
+      margin: 0;
+      background: #f5f7fa;
+      padding-bottom: 70px;
+    }
+
+    header {
+      background: linear-gradient(to left, #6f4e37, #7b5a47);
+      color: #fff;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    nav a:hover {
+      color: #f1c40f;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .hero-text h2 {
+      font-size: 30px;
+      color: #1c2b39;
+    }
+
+    .hero-text p {
+      color: #555;
+      line-height: 2;
+      font-size: 18px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 350px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .card img {
+      width: 200px;
+      display: block;
+      margin: auto;
+      border-radius: 10px;
+    }
+
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 30px;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .feature {
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .feature .icon {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .feature h3 {
+      font-size: 20px;
+      color: #1c2b39;
+      margin: 0 0 8px;
+    }
+
+    .feature p {
+      font-size: 16px;
+      color: #666;
+      margin: 0;
+    }
+
+    .page {
+      display: none;
+    }
+
+    .active {
+      display: block;
+    }
+
+    button {
+      margin-top: 10px;
+      background: #0e3a5d;
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-family: 'Cairo', Arial, sans-serif;
+    }
+
+    button:hover {
+      background: #1a5285;
+    }
+
+    ul {
+      font-size: 17px;
+      line-height: 2;
+    }
+
+    .page-content {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .page-content h2 {
+      color: #1c2b39;
+      font-size: 26px;
+      border-bottom: 3px solid #6f4e37;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+
+    .page-content p {
+      color: #555;
+      line-height: 2;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background: #f5f7fa;
+      padding: 15px 20px;
+      border-radius: 10px;
+      font-size: 17px;
+      color: #1c2b39;
+    }
+
+    .contact-item .icon {
+      font-size: 24px;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .skill-tag {
+      background: #0e3a5d;
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 15px;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: linear-gradient(to left, #6f4e37, #7b5a47);
+      color: #fff;
+      padding: 12px 20px;
+      font-weight: bold;
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-text {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .teacher-name {
+      font-weight: bold;
+      color: #f1c40f;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        padding: 20px;
+      }
+      .card {
+        width: 100%;
+      }
+      header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+      .page-content {
+        margin: 20px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>ثانوية الحديثة الأهلية بينبع</h1>
+  <nav>
+    <a onclick="showPage(&#39;home&#39;)">الرئيسية</a>
+    <a onclick="showPage(&#39;about&#39;)">من أنا</a>
+    <a onclick="showPage(&#39;contact&#39;)">للتواصل معي</a>
+  </nav>
+</header>
+
+<!-- الصفحة الرئيسية -->
+<div id="home" class="page active">
+
+  <section class="hero">
+
+    <div class="card">
+      <img src="./موقعي الخاص بمادة التقنية الرقمية_files/logo.png" alt="شعار المدرسة" onerror="this.style.display=&#39;none&#39;; this.nextElementSibling.style.display=&#39;block&#39;" style="display: none;">
+      <div style="display: block; font-size: 60px; margin: 20px 0px;">🏫</div>
+      <h3>ثانوية الحديثة الأهلية بينبع</h3>
+    </div>
+
+    <div class="hero-text">
+      <h2>مرحباً بكم في موقعي الشخصي 👋</h2>
+      <p>
+        أنا طالب في المرحلة الثانوية، أدرس في ثانوية الحديثة الأهلية بينبع، أتعلم برمجة المواقع باستخدام HTML وCSS وJavaScript.
+        هذا الموقع هو مشروع بسيط يعرض مهاراتي في البرمجة ويعكس تطوري في مجال التقنية.
+      </p>
+      <p>
+        أسعى دائماً إلى تطوير نفسي واكتساب مهارات جديدة تساعدني في المستقبل الجامعي والمهني.
+      </p>
+      <button onclick="showPage(&#39;about&#39;)">تعرّف عليّ أكثر</button>
+    </div>
+
+  </section>
+
+  <section class="features">
+
+    <div class="feature">
+      <div class="icon">🎓</div>
+      <h3>تعليم متميز</h3>
+      <p>برامج حديثة وفق المعايير العالمية</p>
+    </div>
+
+    <div class="feature">
+      <div class="icon">💻</div>
+      <h3>برمجة إبداعية</h3>
+      <p>تطوير مواقع احترافية بأحدث التقنيات</p>
+    </div>
+
+    <div class="feature">
+      <div class="icon">🚀</div>
+      <h3>مستقبل واعد</h3>
+      <p>بناء مهارات تقنية للمستقبل الرقمي</p>
+    </div>
+
+  </section>
+
+</div>
+
+<!-- صفحة من أنا -->
+<div id="about" class="page">
+  <div class="page-content">
+    <h2>من أنا؟</h2>
+    <p>
+      أنا طالب في ثانوية الحديثة الأهلية بينبع، أهتم بمجال التقنية والبرمجة. أدرس مادة التقنية الرقمية وأسعى لتطوير مهاراتي في بناء المواقع الإلكترونية.
+    </p>
+    <p>
+      أؤمن بأن التعلم رحلة مستمرة، وأن مجال التقنية يفتح آفاقاً واسعة للمستقبل. هذا الموقع هو خطوة أولى في طريق الألف ميل.
+    </p>
+
+    <h2 style="margin-top:30px;">مهاراتي التقنية</h2>
+    <div class="skills-list">
+      <span class="skill-tag">HTML5</span>
+      <span class="skill-tag">CSS3</span>
+      <span class="skill-tag">JavaScript</span>
+      <span class="skill-tag">تصميم الويب</span>
+      <span class="skill-tag">التقنية الرقمية</span>
+    </div>
+
+    <h2 style="margin-top:30px;">أهدافي</h2>
+    <ul>
+      <li>الالتحاق بتخصص هندسة البرمجيات في الجامعة</li>
+      <li>إتقان لغات برمجة متعددة</li>
+      <li>بناء تطبيقات وأنظمة مفيدة للمجتمع</li>
+      <li>المساهمة في التحول الرقمي للمملكة العربية السعودية</li>
+    </ul>
+
+    <button onclick="showPage(&#39;home&#39;)">العودة للرئيسية</button>
+  </div>
+</div>
+
+<!-- صفحة التواصل -->
+<div id="contact" class="page">
+  <div class="page-content">
+    <h2>للتواصل معي</h2>
+    <p>يسعدني التواصل معكم عبر القنوات التالية:</p>
+
+    <div class="contact-info">
+      <div class="contact-item">
+        <span class="icon">🏫</span>
+        <span>ثانوية الحديثة الأهلية بينبع</span>
+      </div>
+      <div class="contact-item">
+        <span class="icon">📧</span>
+        <span>البريد الإلكتروني: student@example.com</span>
+      </div>
+      <div class="contact-item">
+        <span class="icon">📱</span>
+        <span>واتساب: أضف رقمك هنا</span>
+      </div>
+      <div class="contact-item">
+        <span class="icon">🌐</span>
+        <span>المادة: التقنية الرقمية</span>
+      </div>
+    </div>
+
+    <button onclick="showPage(&#39;home&#39;)" style="margin-top:25px;">العودة للرئيسية</button>
+  </div>
+</div>
+
+<footer>
+  <span>ثانوية الحديثة الأهلية بينبع</span>
+  <span class="footer-text">مادة التقنية الرقمية © 2025</span>
+  <span>إعداد: <span class="teacher-name">الطالب</span></span>
+</footer>
+
+<script>
+  function showPage(pageId) {
+    // إخفاء جميع الصفحات
+    document.querySelectorAll('.page').forEach(function(p) {
+      p.classList.remove('active');
+    });
+    // إظهار الصفحة المطلوبة
+    var target = document.getElementById(pageId);
+    if (target) {
+      target.classList.add('active');
+      window.scrollTo(0, 0);
+    }
+  }
+</script>
+
+
+
+</body></html>
